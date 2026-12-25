@@ -1,0 +1,9 @@
+.git
+node_modules
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__
+README.md
